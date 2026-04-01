@@ -1,0 +1,324 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectrum Tech | AI & Cybersecurity</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .home-btn{
+      display:block;
+      margin:40px auto;
+      padding:14px 35px;
+      border-radius:50px;
+      background:linear-gradient(90deg,#38bdf8,#a78bfa,#f472b6);
+      color:#000;
+      font-weight:600;
+      text-decoration:none;
+      text-align:center;
+      width:max-content;
+      transition:0.3s;
+    }
+
+    .home-btn:hover{
+      transform:translateY(-5px);
+      box-shadow:0 15px 30px rgba(167,139,250,0.6);
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+        url('https://images.unsplash.com/photo-1677442136019-21780ecad995') no-repeat center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      background: linear-gradient(90deg, #38bdf8, #a78bfa, #f472b6);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    header p {
+      max-width: 700px;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 80px 20px;
+      position: relative;
+    }
+
+    section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+
+    section .content {
+      position: relative;
+      z-index: 1;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.2rem;
+      color: #f472b6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 25px;
+      transition: 0.4s;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.03);
+      background: linear-gradient(135deg, #38bdf8, #a78bfa);
+    }
+
+    .card img {
+      width: 70px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    /* Backgrounds */
+    .ai { background: url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485') center/cover; }
+    .impact { background: url('https://images.unsplash.com/photo-1581090700227-1e8a9b1b5c47') center/cover; }
+    .cyber { background: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b') center/cover; }
+    .areas { background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') center/cover; }
+
+    /* NEW SECTIONS */
+    .mission { background: #020617; }
+    .crew { background: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c') center/cover; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Spectrum Tech</h1>
+  <p>Exploring AI innovation and securing the digital future</p>
+</header>
+
+<!-- MISSION & VISION -->
+<section class="mission">
+  <div class="content">
+    <h2>Our Mission & Vision</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>
+          To empower individuals and organizations through innovative AI solutions 
+          and strong cybersecurity practices that ensure a safer digital world.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+          To become a leading tech force in Africa and beyond, driving the future 
+          of intelligent systems and digital security.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ai">
+  <div class="content">
+    <h2>The Vast World of AI</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/artificial-intelligence.png"/>
+        <h3>Machine Learning</h3>
+        <p>AI learns from data to improve automatically.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/chatbot.png"/>
+        <h3>NLP</h3>
+        <p>Understanding and generating human language.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/visible.png"/>
+        <h3>Vision</h3>
+        <p>AI that sees and interprets images.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/robot.png"/>
+        <h3>Robotics</h3>
+        <p>Smart machines performing tasks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="impact">
+  <div class="content">
+    <h2>Impact & Benefits</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/hospital.png"/>
+        <h3>Healthcare</h3>
+        <p>Better diagnosis and treatments.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/classroom.png"/>
+        <h3>Education</h3>
+        <p>Personalized learning experiences.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/business.png"/>
+        <h3>Business</h3>
+        <p>Automation and smart decisions.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/smartphone.png"/>
+        <h3>Daily Life</h3>
+        <p>Convenience and smart tools.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cyber">
+  <div class="content">
+    <h2>Cybersecurity Importance</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/lock.png"/>
+        <h3>Data Protection</h3>
+        <p>Keeping data safe from hackers.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/privacy.png"/>
+        <h3>Privacy</h3>
+        <p>Protecting personal information.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/security-checked.png"/>
+        <h3>Threat Prevention</h3>
+        <p>Stopping cyber attacks early.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/trust.png"/>
+        <h3>Trust</h3>
+        <p>Building confidence online.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas">
+  <div class="content">
+    <h2>Cybersecurity Areas</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/network.png"/>
+        <h3>Network Security</h3>
+        <p>Protecting systems and networks.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/source-code.png"/>
+        <h3>App Security</h3>
+        <p>Securing software applications.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/cloud.png"/>
+        <h3>Cloud Security</h3>
+        <p>Protecting cloud-based data.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/hacker.png"/>
+        <h3>Ethical Hacking</h3>
+        <p>Finding weaknesses before attackers do.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR CREW -->
+<section class="crew">
+  <div class="content">
+    <h2>Meet Our Crew</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/user.png"/>
+        <h3>John Doe</h3>
+        <p> AI Specialist</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/user.png"/>
+        <h3>Jane Smith</h3>
+        <p>Cybersecurity Analyst</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/user.png"/>
+        <h3>Michael Lee</h3>
+        <p>Software Engineer</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/color/96/user.png"/>
+        <h3>Moses shekinah</h3>
+        <p>UI/UX Designer and Founder of company</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a href="file:///C:/Users/USER/Documents/Spectrum%20tech/tesla%20234.html" class="home-btn">Return Back Home</a>
+
+<footer>
+  <p>© 2026 Spectrum Tech✨ | AI & Cybersecurity</p>
+</footer>
+
+</body>
+</html>
